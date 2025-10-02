@@ -1,6 +1,6 @@
 # 📝 React Not Uygulaması
 
-React ve TailwindCSS ile geliştirilmiş basit ve şık bir not alma uygulaması.
+React ve TailwindCSS ile geliştirilmiş basit bir not alma uygulaması.
 
 ## 🚀 Canlı Demo
 
@@ -11,15 +11,14 @@ Uygulamayı buradan inceleyebilirsiniz: [React Not Uygulaması](https://soft-str
 
 - 🎨 Renkli notlar
 - 🔍 Anlık arama özelliği
-- 📱 Responsive tasarım
-- ⚡ Vite ile optimize edilmiş performans
+
 
 ## 🛠️ Teknolojiler
 
 - React
 - TailwindCSS
 - Vite
-- ESLint
+
 
 ## 🚦 Başlangıç
 
